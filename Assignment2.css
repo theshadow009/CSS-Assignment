@@ -1,0 +1,41 @@
+.inner {
+  border: 2px solid black;
+  padding: 15px 25px;
+  display: inline-block;
+}
+
+.inner1 {
+  display: inline-block;
+  width: 150px;
+  height: 200px;
+  margin: 10px;
+  padding-top: 10px;
+  text-align: center;
+  vertical-align: top;
+  box-sizing: border-box;
+  background-color: #b5b726;
+}
+
+.inner2 {
+  display: inline-block;
+  width: 150px;
+  height: 200px;
+  margin: 10px;
+  padding-top: 10px;
+  text-align: center;
+  vertical-align: top;
+  box-sizing: border-box;
+  background-color: #d62d64;
+}
+
+.inner3 {
+  display: inline-block;
+  width: 150px;
+  height: 200px;
+  margin: 10px;
+  padding-top: 10px;
+  text-align: center;
+  vertical-align: top;
+  box-sizing: border-box;
+  background-color: lightblue;
+}
